@@ -1,2 +1,1 @@
-# Extreme-GeoFS-thrust-instructions-repo
-instructions to making your plane super fast in geofs
+So basically what you wanna do here is press Ctrl + Shift + I in GeoFS, once you've done that, go to the Console tab after you have done the first steps now you should type this in: geofs.aircraft.instance.parts.engine1&2 if your plane has 4 engines you gotta type this 4 times: geofs.aircraft.instance.parts.engine1, geofs.aircraft.instance.parts.engine2, geofs.aircraft.instance.parts.engine3, geofs.aircraft.instance.parts.engine4. So yeah thats pretty much it!
